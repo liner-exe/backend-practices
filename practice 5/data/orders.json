@@ -1,0 +1,542 @@
+[
+    {
+        "id": 1,
+        "customer": "Таисия Львовна Гордеева",
+        "email": "alina28@example.net",
+        "city": "Луховицы",
+        "delivery": "courier",
+        "amount": 9160,
+        "orderedAt": "2026-02-22"
+    },
+    {
+        "id": 2,
+        "customer": "Марта Дмитриевна Голубева",
+        "email": "gennadii83@example.com",
+        "city": "Озёры",
+        "delivery": "pickup",
+        "amount": 10556,
+        "orderedAt": "2026-05-26"
+    },
+    {
+        "id": 3,
+        "customer": "Лаврентьев Степан Фёдорович",
+        "email": "florentina.grisin@example.com",
+        "city": "Раменское",
+        "delivery": "post",
+        "amount": 7948,
+        "orderedAt": "2026-06-08"
+    },
+    {
+        "id": 4,
+        "customer": "Ян Максимович Кудряшов",
+        "email": "vladislav35@example.org",
+        "city": "Серебряные Пруды",
+        "delivery": "pickup",
+        "amount": 2525,
+        "orderedAt": "2026-02-17"
+    },
+    {
+        "id": 5,
+        "customer": "Феликс Иванович Тетерин",
+        "email": "zersova@example.net",
+        "city": "Ногинск",
+        "delivery": "courier",
+        "amount": 14691,
+        "orderedAt": "2026-05-01"
+    },
+    {
+        "id": 6,
+        "customer": "Королёв Сергей Максимович",
+        "email": "kudryvteva.afanasii@example.com",
+        "city": "Пушкино",
+        "delivery": "courier",
+        "amount": 15776,
+        "orderedAt": "2026-05-14"
+    },
+    {
+        "id": 7,
+        "customer": "Михеева Любовь Борисовна",
+        "email": "florentina.zuravleva@example.com",
+        "city": "Сергиев Посад",
+        "delivery": "courier",
+        "amount": 11975,
+        "orderedAt": "2026-04-09"
+    },
+    {
+        "id": 8,
+        "customer": "Панов Матвей Владимирович",
+        "email": "ignatii.guseva@example.com",
+        "city": "Павловский Посад",
+        "delivery": "pickup",
+        "amount": 12698,
+        "orderedAt": "2026-01-27"
+    },
+    {
+        "id": 9,
+        "customer": "Михаил Алексеевич Яковлев",
+        "email": "grigorii22@example.net",
+        "city": "Озёры",
+        "delivery": "pickup",
+        "amount": 16690,
+        "orderedAt": "2026-02-17"
+    },
+    {
+        "id": 10,
+        "customer": "Мясников Тарас Львович",
+        "email": "vitalii63@example.net",
+        "city": "Кашира",
+        "delivery": "pickup",
+        "amount": 4559,
+        "orderedAt": "2026-01-13"
+    },
+    {
+        "id": 11,
+        "customer": "Иммануил Романович Фёдоров",
+        "email": "rmikailova@example.com",
+        "city": "Щёлково",
+        "delivery": "courier",
+        "amount": 12133,
+        "orderedAt": "2026-04-05"
+    },
+    {
+        "id": 12,
+        "customer": "Надежда Борисовна Пестова",
+        "email": "xlarionova@example.com",
+        "city": "Щёлково",
+        "delivery": "pickup",
+        "amount": 2532,
+        "orderedAt": "2026-03-30"
+    },
+    {
+        "id": 13,
+        "customer": "Алина Андреевна Орлова",
+        "email": "ily91@example.net",
+        "city": "Чехов",
+        "delivery": "post",
+        "amount": 11704,
+        "orderedAt": "2026-02-24"
+    },
+    {
+        "id": 14,
+        "customer": "Лукина Татьяна Борисовна",
+        "email": "sorokina.nataly@example.net",
+        "city": "Дмитров",
+        "delivery": "pickup",
+        "amount": 15161,
+        "orderedAt": "2026-01-07"
+    },
+    {
+        "id": 15,
+        "customer": "Лидия Романовна Ковалёва",
+        "email": "noskov.lada@example.org",
+        "city": "Шатура",
+        "delivery": "post",
+        "amount": 9843,
+        "orderedAt": "2026-05-13"
+    },
+    {
+        "id": 16,
+        "customer": "Эльвира Владимировна Громова",
+        "email": "eva47@example.com",
+        "city": "Коломна",
+        "delivery": "post",
+        "amount": 3314,
+        "orderedAt": "2026-02-18"
+    },
+    {
+        "id": 17,
+        "customer": "Чернов Тит Алексеевич",
+        "email": "xguseva@example.com",
+        "city": "Щёлково",
+        "delivery": "post",
+        "amount": 2497,
+        "orderedAt": "2026-06-18"
+    },
+    {
+        "id": 18,
+        "customer": "Ларионов Эрик Сергеевич",
+        "email": "bogdan.kalinin@example.com",
+        "city": "Талдом",
+        "delivery": "post",
+        "amount": 7846,
+        "orderedAt": "2026-02-14"
+    },
+    {
+        "id": 19,
+        "customer": "Селиверстов Роман Андреевич",
+        "email": "makar.ustinova@example.org",
+        "city": "Видное",
+        "delivery": "pickup",
+        "amount": 7301,
+        "orderedAt": "2026-05-19"
+    },
+    {
+        "id": 20,
+        "customer": "Нонна Андреевна Власова",
+        "email": "koseleva.aleksandra@example.net",
+        "city": "Домодедово",
+        "delivery": "courier",
+        "amount": 9354,
+        "orderedAt": "2026-04-22"
+    },
+    {
+        "id": 21,
+        "customer": "Родионова Рената Евгеньевна",
+        "email": "abram.dorofeeva@example.com",
+        "city": "Шаховская",
+        "delivery": "pickup",
+        "amount": 1293,
+        "orderedAt": "2026-06-07"
+    },
+    {
+        "id": 22,
+        "customer": "Маргарита Ивановна Симонова",
+        "email": "ymerkusev@example.net",
+        "city": "Раменское",
+        "delivery": "courier",
+        "amount": 16991,
+        "orderedAt": "2026-04-08"
+    },
+    {
+        "id": 23,
+        "customer": "Мишин Афанасий Алексеевич",
+        "email": "vasilii63@example.net",
+        "city": "Видное",
+        "delivery": "pickup",
+        "amount": 7055,
+        "orderedAt": "2026-06-04"
+    },
+    {
+        "id": 24,
+        "customer": "Гришина Анна Александровна",
+        "email": "wsimonova@example.org",
+        "city": "Наро-Фоминск",
+        "delivery": "pickup",
+        "amount": 13900,
+        "orderedAt": "2026-02-09"
+    },
+    {
+        "id": 25,
+        "customer": "Семёнова Федосья Максимовна",
+        "email": "zeliseev@example.net",
+        "city": "Дмитров",
+        "delivery": "pickup",
+        "amount": 14439,
+        "orderedAt": "2026-04-20"
+    },
+    {
+        "id": 26,
+        "customer": "Полякова Виктория Максимовна",
+        "email": "novikov.filipp@example.org",
+        "city": "Можайск",
+        "delivery": "courier",
+        "amount": 11882,
+        "orderedAt": "2026-06-05"
+    },
+    {
+        "id": 27,
+        "customer": "Абрамова Любовь Фёдоровна",
+        "email": "elena.sukina@example.com",
+        "city": "Серебряные Пруды",
+        "delivery": "pickup",
+        "amount": 11224,
+        "orderedAt": "2026-03-15"
+    },
+    {
+        "id": 28,
+        "customer": "Рафаил Иванович Николаев",
+        "email": "burov.veronika@example.com",
+        "city": "Солнечногорск",
+        "delivery": "courier",
+        "amount": 17879,
+        "orderedAt": "2026-05-28"
+    },
+    {
+        "id": 29,
+        "customer": "Шубин Тимур Борисович",
+        "email": "petr86@example.com",
+        "city": "Клин",
+        "delivery": "pickup",
+        "amount": 16559,
+        "orderedAt": "2026-02-01"
+    },
+    {
+        "id": 30,
+        "customer": "Инесса Алексеевна Фокина",
+        "email": "elizaveta.nikolaev@example.com",
+        "city": "Щёлково",
+        "delivery": "post",
+        "amount": 6232,
+        "orderedAt": "2026-05-14"
+    },
+    {
+        "id": 31,
+        "customer": "Хохлова Елена Фёдоровна",
+        "email": "krasilnikova.faina@example.net",
+        "city": "Павловский Посад",
+        "delivery": "pickup",
+        "amount": 7403,
+        "orderedAt": "2026-01-12"
+    },
+    {
+        "id": 32,
+        "customer": "Савина Анна Романовна",
+        "email": "dobryny.gromova@example.org",
+        "city": "Пушкино",
+        "delivery": "pickup",
+        "amount": 672,
+        "orderedAt": "2026-04-15"
+    },
+    {
+        "id": 33,
+        "customer": "Аполлон Андреевич Артемьев",
+        "email": "maksim13@example.org",
+        "city": "Озёры",
+        "delivery": "courier",
+        "amount": 13816,
+        "orderedAt": "2026-02-22"
+    },
+    {
+        "id": 34,
+        "customer": "Нонна Евгеньевна Савельева",
+        "email": "lydmila.krykov@example.org",
+        "city": "Балашиха",
+        "delivery": "courier",
+        "amount": 2360,
+        "orderedAt": "2026-06-09"
+    },
+    {
+        "id": 35,
+        "customer": "Альбина Александровна Большакова",
+        "email": "alla88@example.org",
+        "city": "Ногинск",
+        "delivery": "pickup",
+        "amount": 5333,
+        "orderedAt": "2026-05-10"
+    },
+    {
+        "id": 36,
+        "customer": "Федосья Фёдоровна Елисеева",
+        "email": "alena35@example.com",
+        "city": "Москва",
+        "delivery": "pickup",
+        "amount": 17121,
+        "orderedAt": "2026-02-27"
+    },
+    {
+        "id": 37,
+        "customer": "Марк Романович Ершов",
+        "email": "renata.rybov@example.net",
+        "city": "Мытищи",
+        "delivery": "courier",
+        "amount": 6431,
+        "orderedAt": "2026-04-18"
+    },
+    {
+        "id": 38,
+        "customer": "Анастасия Романовна Рябова",
+        "email": "cernov.filipp@example.net",
+        "city": "Ступино",
+        "delivery": "pickup",
+        "amount": 9444,
+        "orderedAt": "2026-05-07"
+    },
+    {
+        "id": 39,
+        "customer": "Антонова Ника Дмитриевна",
+        "email": "remelynov@example.com",
+        "city": "Мытищи",
+        "delivery": "post",
+        "amount": 2307,
+        "orderedAt": "2026-04-05"
+    },
+    {
+        "id": 40,
+        "customer": "Рогов Максим Иванович",
+        "email": "isoloveva@example.com",
+        "city": "Коломна",
+        "delivery": "courier",
+        "amount": 11004,
+        "orderedAt": "2026-04-28"
+    },
+    {
+        "id": 41,
+        "customer": "Болеслав Евгеньевич Носков",
+        "email": "ily.borisova@example.net",
+        "city": "Воскресенск",
+        "delivery": "courier",
+        "amount": 716,
+        "orderedAt": "2026-01-25"
+    },
+    {
+        "id": 42,
+        "customer": "Горбачёв Андрей Сергеевич",
+        "email": "aleksei21@example.net",
+        "city": "Раменское",
+        "delivery": "post",
+        "amount": 8476,
+        "orderedAt": "2026-05-15"
+    },
+    {
+        "id": 43,
+        "customer": "Волков Ян Борисович",
+        "email": "margarita39@example.net",
+        "city": "Орехово-Зуево",
+        "delivery": "pickup",
+        "amount": 12947,
+        "orderedAt": "2026-04-15"
+    },
+    {
+        "id": 44,
+        "customer": "Калинин Вячеслав Алексеевич",
+        "email": "gennadii.artemev@example.com",
+        "city": "Талдом",
+        "delivery": "pickup",
+        "amount": 9682,
+        "orderedAt": "2026-01-09"
+    },
+    {
+        "id": 45,
+        "customer": "Куликов Лаврентий Андреевич",
+        "email": "lidiy20@example.net",
+        "city": "Шатура",
+        "delivery": "courier",
+        "amount": 1988,
+        "orderedAt": "2026-04-04"
+    },
+    {
+        "id": 46,
+        "customer": "Сафонова Татьяна Максимовна",
+        "email": "kulikov.boleslav@example.com",
+        "city": "Подольск",
+        "delivery": "courier",
+        "amount": 8037,
+        "orderedAt": "2026-06-02"
+    },
+    {
+        "id": 47,
+        "customer": "Мальвина Алексеевна Колесникова",
+        "email": "visakov@example.org",
+        "city": "Можайск",
+        "delivery": "post",
+        "amount": 9637,
+        "orderedAt": "2026-01-13"
+    },
+    {
+        "id": 48,
+        "customer": "Блохина Мария Евгеньевна",
+        "email": "afanaseva.miroslav@example.net",
+        "city": "Наро-Фоминск",
+        "delivery": "post",
+        "amount": 6557,
+        "orderedAt": "2026-02-27"
+    },
+    {
+        "id": 49,
+        "customer": "Сазонова Майя Ивановна",
+        "email": "rstepanova@example.com",
+        "city": "Шатура",
+        "delivery": "courier",
+        "amount": 12796,
+        "orderedAt": "2026-01-12"
+    },
+    {
+        "id": 50,
+        "customer": "Эмилия Сергеевна Степанова",
+        "email": "qkudrysov@example.com",
+        "city": "Лотошино",
+        "delivery": "pickup",
+        "amount": 1782,
+        "orderedAt": "2026-03-17"
+    },
+    {
+        "id": 51,
+        "customer": "Крылов Абрам Борисович",
+        "email": "vil.eliseev@example.com",
+        "city": "Лотошино",
+        "delivery": "courier",
+        "amount": 15383,
+        "orderedAt": "2026-01-18"
+    },
+    {
+        "id": 52,
+        "customer": "Иванова Инна Андреевна",
+        "email": "zinaida.belykov@example.net",
+        "city": "Щёлково",
+        "delivery": "post",
+        "amount": 9280,
+        "orderedAt": "2026-06-26"
+    },
+    {
+        "id": 53,
+        "customer": "Шашков Фёдор Романович",
+        "email": "dina89@example.org",
+        "city": "Подольск",
+        "delivery": "pickup",
+        "amount": 14320,
+        "orderedAt": "2026-02-10"
+    },
+    {
+        "id": 54,
+        "customer": "Зыков Владлен Сергеевич",
+        "email": "lydmila56@example.com",
+        "city": "Подольск",
+        "delivery": "post",
+        "amount": 8995,
+        "orderedAt": "2026-03-05"
+    },
+    {
+        "id": 55,
+        "customer": "Влад Иванович Назаров",
+        "email": "kirill76@example.com",
+        "city": "Талдом",
+        "delivery": "post",
+        "amount": 1835,
+        "orderedAt": "2026-06-20"
+    },
+    {
+        "id": 56,
+        "customer": "Гурьев Данила Евгеньевич",
+        "email": "nonna12@example.org",
+        "city": "Красногорск",
+        "delivery": "pickup",
+        "amount": 13608,
+        "orderedAt": "2026-05-12"
+    },
+    {
+        "id": 57,
+        "customer": "Роман Иванович Кузнецов",
+        "email": "ylian91@example.net",
+        "city": "Можайск",
+        "delivery": "pickup",
+        "amount": 10252,
+        "orderedAt": "2026-04-02"
+    },
+    {
+        "id": 58,
+        "customer": "Терентьева Нонна Евгеньевна",
+        "email": "subina.vasilisa@example.org",
+        "city": "Чехов",
+        "delivery": "pickup",
+        "amount": 12842,
+        "orderedAt": "2026-02-11"
+    },
+    {
+        "id": 59,
+        "customer": "Яна Максимовна Сергеева",
+        "email": "iosif84@example.net",
+        "city": "Волоколамск",
+        "delivery": "post",
+        "amount": 14659,
+        "orderedAt": "2026-02-20"
+    },
+    {
+        "id": 60,
+        "customer": "Устинова Светлана Львовна",
+        "email": "grisin.elena@example.org",
+        "city": "Видное",
+        "delivery": "post",
+        "amount": 2994,
+        "orderedAt": "2026-06-21"
+    }
+]
